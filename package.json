@@ -19,24 +19,24 @@
     "test:net": "node scripts/net-test.mjs"
   },
   "dependencies": {
-    "@iwsdk/core": "1.1.0",
+    "@iwsdk/core": "1.2.0",
     "@pmndrs/uikit": "^1.0.78",
     "@pmndrs/uikit-horizon": "^1.0.78",
     "@pmndrs/uikit-lucide": "^1.0.78",
     "three": "npm:super-three@0.185.0"
   },
   "devDependencies": {
-    "@iwsdk/cli": "1.1.0",
-    "@iwsdk/reference": "1.1.0",
-    "@iwsdk/vite-plugin-dev": "1.1.0",
+    "@iwsdk/cli": "1.2.0",
+    "@iwsdk/reference": "1.2.0",
+    "@iwsdk/vite-plugin-dev": "1.2.0",
     "@meta-quest/metavr": "^1.10.0",
     "@types/three": "^0.185.0",
     "@types/ws": "^8.18.2",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "typescript": "^7.0.2",
     "vite": "^7.3.8",
     "vitest": "^5.1.2",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "overrides": {
     "sharp": "0.35.5",
