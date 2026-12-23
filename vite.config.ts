@@ -22,9 +22,9 @@ export default defineConfig({
     outDir: 'dist',
     sourcemap: process.env.NODE_ENV !== 'production',
     target: 'esnext',
-    rollupOptions: { input: './index.html' },
+    rolldownOptions: { input: './index.html' },
   },
-  esbuild: { target: 'esnext' },
+  oxc: { target: 'esnext' },
   // @drawcall/uikitml otherwise pulls a second three/@pmndrs/uikit graph
   // (a plain three alongside the app's super-three). Duplicate Component classes break
   // instanceof checks → "Only pmndrs/uikit components can be added as children".
@@ -45,7 +45,7 @@ export default defineConfig({
       '@pmndrs/uikit-lucide',
       '@drawcall/uikitml',
     ],
-    esbuildOptions: { target: 'esnext' },
+    rolldownOptions: { transform: { target: 'esnext' } },
   },
   publicDir: 'public',
   base: './',
